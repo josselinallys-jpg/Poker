@@ -1,0 +1,67 @@
+# Build outputs
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio / VS Code
+.vs/
+.vscode/*
+!.vscode/extensions.json
+!.vscode/launch.json
+!.vscode/settings.json
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# .NET and NuGet artifacts
+project.lock.json
+project.fragment.lock.json
+artifacts/
+packages/
+*.nupkg
+*.snupkg
+
+# Test and coverage outputs
+TestResults/
+coverage/
+*.trx
+*.coverage
+*.coveragexml
+
+# Runtime logs and local diagnostics
+logs/
+*.log
+
+# Temporary files and local scratch data
+tmp/
+temp/
+*.tmp
+*.temp
+*.bak
+*.swp
+
+# Publish and packaging outputs
+publish/
+*.publishsettings
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+
+# Local TLS certificates and private keys
+certs/
+*.pfx
+*.p12
+*.key
+*.crt
+*.cer
+
+# Generated WPF files (normally under obj, listed explicitly for clarity)
+*.g.cs
+*.g.i.cs
